@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <title>Result</title>
+</head>
+
+<body>
+
+    <center>
+
+        <h2>Quiz Completed</h2>
+
+        <table border="2" cellpadding="8">
+            <tr>
+                <th>Q No.</th>
+                <th>Question</th>
+                <th>Answer</th>
+                <th>User Answer</th>
+                <th>Marks</th>
+            </tr>
+
+            <tr th:each="q : ${session.list}">
+                <td th:text="${q.qno}"></td>
+                <td th:text="${q.question}"></td>
+                <td th:text="${q.answer}"></td>
+                <td th:text="${q.userans}"></td>
+                <td th:text="${q.marks}"></td>
+            </tr>
+        </table>
+
+        <h1>Total = <span th:text="${total}"></span></h1>
+
+    </center>
+
+</body>
+
+</html>

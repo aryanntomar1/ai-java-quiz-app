@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+
+Q.<span th:text="${current_question.qno}"></span>
+<br>
+<span th:text="${current_question.question}"></span>
+<form action="next">
+	True <input type="radio" value="true" name="userans"><br>
+	False <input type="radio" value="false" name="userans"><br>
+	<input type="submit" value="Next">
+	
+</form>
+
+</body>
+</html>
